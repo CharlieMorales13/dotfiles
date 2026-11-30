@@ -13,6 +13,7 @@ brew "zoxide"
 brew "starship"
 brew "mise"
 brew "uv"
+brew "age"         # cifrado de archivos (respaldos cifrados de COCOVA)
 
 # Cloud
 tap "hashicorp/tap"
