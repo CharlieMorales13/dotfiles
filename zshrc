@@ -28,3 +28,6 @@ export PATH="$PATH:$HOME/.pub-cache/bin"
 
 # Allow comments in interactive commands
 setopt interactivecomments
+
+# Unity CLI
+if [ -f "/Users/carlosmorales/.unity/env" ]; then . "/Users/carlosmorales/.unity/env"; fi
